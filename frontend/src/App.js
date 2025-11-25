@@ -899,11 +899,11 @@ function Website() {
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <a href="#contato" className="group px-8 py-4 bg-white text-blue-600 rounded-xl text-lg font-semibold hover:shadow-2xl hover:scale-105 transition-all flex items-center gap-2" data-testid="cta-button">
-              Começar Projeto
+              Solicitar Orçamento
               <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
             </a>
             <a href="#servicos" className="px-8 py-4 bg-white/10 backdrop-blur-md text-white rounded-xl text-lg font-semibold border-2 border-white/20 hover:bg-white/20 transition-all">
-              Ver Serviços
+              Nossos Sistemas
             </a>
           </div>
         </div>
