@@ -1119,11 +1119,11 @@ function Website() {
               <ul className="space-y-3 text-gray-300">
                 <li className="flex items-center gap-2">
                   <Mail className="h-4 w-4 text-blue-400" />
-                  contato@agencia.com
+                  dev@agencia.com
                 </li>
                 <li className="flex items-center gap-2">
                   <Smartphone className="h-4 w-4 text-blue-400" />
-                  +55 (11) 9999-9999
+                  +55 (11) 98765-4321
                 </li>
                 <li className="flex items-center gap-2">
                   <Globe className="h-4 w-4 text-blue-400" />
