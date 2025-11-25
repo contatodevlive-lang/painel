@@ -831,27 +831,27 @@ function Website() {
 
   const services = [
     {
-      title: 'Desenvolvimento Web',
-      description: 'Criamos sites e aplicações web modernas, responsivas e de alta performance.',
+      title: 'Sistemas Web Personalizados',
+      description: 'Desenvolvemos sistemas sob medida com React, Node.js e Python para automatizar e otimizar seus processos.',
       icon: Globe,
       gradient: 'from-blue-500 to-cyan-500'
     },
     {
-      title: 'Design UI/UX',
-      description: 'Interfaces intuitivas e experiências memoráveis para seus usuários.',
-      icon: Palette,
+      title: 'APIs & Integrações',
+      description: 'Criamos APIs RESTful robustas e integrações com sistemas terceiros para conectar sua operação.',
+      icon: Zap,
       gradient: 'from-purple-500 to-pink-500'
     },
     {
-      title: 'Marketing Digital',
-      description: 'Estratégias completas para aumentar sua presença online e gerar resultados.',
-      icon: Smartphone,
+      title: 'Painéis Administrativos',
+      description: 'Dashboards completos para gestão de dados, usuários, relatórios e controle total do seu negócio.',
+      icon: LayoutDashboard,
       gradient: 'from-orange-500 to-red-500'
     },
     {
-      title: 'Consultoria',
-      description: 'Orientação especializada para transformar suas ideias em realidade digital.',
-      icon: Lightbulb,
+      title: 'Banco de Dados & Cloud',
+      description: 'Arquitetura escalável com MongoDB, PostgreSQL e deploy em ambientes cloud modernos.',
+      icon: Folder,
       gradient: 'from-green-500 to-emerald-500'
     }
   ];
