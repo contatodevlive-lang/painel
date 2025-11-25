@@ -987,26 +987,26 @@ function Website() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-4">
                   <div className="p-6 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl text-white">
-                    <TrendingUp className="h-8 w-8 mb-3" />
-                    <h3 className="font-bold text-lg mb-2">Crescimento</h3>
-                    <p className="text-sm opacity-90">Resultados mensuráveis</p>
+                    <Globe className="h-8 w-8 mb-3" />
+                    <h3 className="font-bold text-lg mb-2">Full Stack</h3>
+                    <p className="text-sm opacity-90">Front + Backend completo</p>
                   </div>
                   <div className="p-6 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl text-white">
                     <CheckCircle className="h-8 w-8 mb-3" />
-                    <h3 className="font-bold text-lg mb-2">Qualidade</h3>
-                    <p className="text-sm opacity-90">Padrões elevados</p>
+                    <h3 className="font-bold text-lg mb-2">Testes & QA</h3>
+                    <p className="text-sm opacity-90">Código testado e seguro</p>
                   </div>
                 </div>
                 <div className="space-y-4 mt-8">
                   <div className="p-6 bg-gradient-to-br from-orange-500 to-red-500 rounded-2xl text-white">
                     <Zap className="h-8 w-8 mb-3" />
-                    <h3 className="font-bold text-lg mb-2">Agilidade</h3>
-                    <p className="text-sm opacity-90">Entregas rápidas</p>
+                    <h3 className="font-bold text-lg mb-2">Performance</h3>
+                    <p className="text-sm opacity-90">Otimização avançada</p>
                   </div>
                   <div className="p-6 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl text-white">
-                    <Award className="h-8 w-8 mb-3" />
-                    <h3 className="font-bold text-lg mb-2">Excelência</h3>
-                    <p className="text-sm opacity-90">Sempre inovando</p>
+                    <Folder className="h-8 w-8 mb-3" />
+                    <h3 className="font-bold text-lg mb-2">Escalável</h3>
+                    <p className="text-sm opacity-90">Cresce com seu negócio</p>
                   </div>
                 </div>
               </div>
