@@ -1095,7 +1095,7 @@ function Website() {
                   Agência Digital
                 </h3>
               </div>
-              <p className="text-gray-300 leading-relaxed">Transformando ideias em realidade digital com inovação e qualidade.</p>
+              <p className="text-gray-300 leading-relaxed">Desenvolvemos sistemas web sob medida com as melhores tecnologias do mercado.</p>
             </div>
             <div>
               <h4 className="font-bold mb-4 text-lg">Serviços</h4>
