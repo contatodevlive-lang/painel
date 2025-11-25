@@ -886,16 +886,16 @@ function Website() {
         <div className="max-w-7xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md rounded-full text-white mb-8 border border-white/20">
             <CheckCircle className="h-4 w-4 text-green-400" />
-            <span className="text-sm font-medium">Projetos de Alta Qualidade</span>
+            <span className="text-sm font-medium">Sistemas Web de Alta Performance</span>
           </div>
           <h1 className="text-5xl md:text-7xl font-bold mb-6 text-white leading-tight">
-            Transformamos Ideias em<br />
+            Desenvolvemos Sistemas<br />
             <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-indigo-400 bg-clip-text text-transparent">
-              Experiências Digitais
+              Web Sob Medida
             </span>
           </h1>
           <p className="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto">
-            Somos uma agência digital especializada em criar soluções inovadoras que impulsionam seu negócio para o futuro.
+            Especializados em criar sistemas web completos, APIs robustas e painéis administrativos que automatizam e escalam seu negócio.
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <a href="#contato" className="group px-8 py-4 bg-white text-blue-600 rounded-xl text-lg font-semibold hover:shadow-2xl hover:scale-105 transition-all flex items-center gap-2" data-testid="cta-button">
