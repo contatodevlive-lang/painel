@@ -3,7 +3,7 @@ import '@/App.css';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import axios from 'axios';
 import { Toaster, toast } from 'sonner';
-import { Menu, X, LayoutDashboard, Folder, CheckSquare, Users, Mail, MessageSquare, Settings, LogOut, Plus, Edit2, Trash2, Send } from 'lucide-react';
+import { Menu, X, LayoutDashboard, Folder, CheckSquare, Users, Mail, MessageSquare, Settings, LogOut, Plus, Edit2, Trash2, Send, Globe, Palette, Smartphone, Lightbulb, ArrowRight, CheckCircle, TrendingUp, Award, Zap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
