@@ -1083,42 +1083,57 @@ function Website() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-slate-900 text-white py-12 px-6">
+      <footer className="bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 text-white py-16 px-6">
         <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-4 gap-8 mb-8">
+          <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div>
-              <h3 className="text-2xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
-                Agência Digital
-              </h3>
-              <p className="text-gray-400">Transformando ideias em realidade digital.</p>
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-400 to-indigo-400 flex items-center justify-center">
+                  <Zap className="h-6 w-6 text-white" />
+                </div>
+                <h3 className="text-2xl font-bold">
+                  Agência Digital
+                </h3>
+              </div>
+              <p className="text-gray-300 leading-relaxed">Transformando ideias em realidade digital com inovação e qualidade.</p>
             </div>
             <div>
-              <h4 className="font-bold mb-4">Serviços</h4>
-              <ul className="space-y-2 text-gray-400">
-                <li><a href="#servicos" className="hover:text-white transition-colors">Desenvolvimento Web</a></li>
-                <li><a href="#servicos" className="hover:text-white transition-colors">Design UI/UX</a></li>
-                <li><a href="#servicos" className="hover:text-white transition-colors">Marketing Digital</a></li>
+              <h4 className="font-bold mb-4 text-lg">Serviços</h4>
+              <ul className="space-y-3 text-gray-300">
+                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Desenvolvimento Web</a></li>
+                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Design UI/UX</a></li>
+                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Marketing Digital</a></li>
+                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Consultoria</a></li>
               </ul>
             </div>
             <div>
-              <h4 className="font-bold mb-4">Empresa</h4>
-              <ul className="space-y-2 text-gray-400">
-                <li><a href="#sobre" className="hover:text-white transition-colors">Sobre Nós</a></li>
-                <li><a href="#contato" className="hover:text-white transition-colors">Contato</a></li>
-                <li><a href="/login" className="hover:text-white transition-colors">Área Admin</a></li>
+              <h4 className="font-bold mb-4 text-lg">Empresa</h4>
+              <ul className="space-y-3 text-gray-300">
+                <li><a href="#sobre" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Sobre Nós</a></li>
+                <li><a href="#contato" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Contato</a></li>
+                <li><a href="/login" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Área Admin</a></li>
               </ul>
             </div>
             <div>
-              <h4 className="font-bold mb-4">Contato</h4>
-              <ul className="space-y-2 text-gray-400">
-                <li>contato@agencia.com</li>
-                <li>+55 (11) 9999-9999</li>
-                <li>São Paulo, Brasil</li>
+              <h4 className="font-bold mb-4 text-lg">Contato</h4>
+              <ul className="space-y-3 text-gray-300">
+                <li className="flex items-center gap-2">
+                  <Mail className="h-4 w-4 text-blue-400" />
+                  contato@agencia.com
+                </li>
+                <li className="flex items-center gap-2">
+                  <Smartphone className="h-4 w-4 text-blue-400" />
+                  +55 (11) 9999-9999
+                </li>
+                <li className="flex items-center gap-2">
+                  <Globe className="h-4 w-4 text-blue-400" />
+                  São Paulo, Brasil
+                </li>
               </ul>
             </div>
           </div>
-          <div className="border-t border-gray-800 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 Agência Digital. Todos os direitos reservados.</p>
+          <div className="border-t border-white/10 pt-8 text-center">
+            <p className="text-gray-300">&copy; 2025 Agência Digital. Todos os direitos reservados.</p>
           </div>
         </div>
       </footer>
