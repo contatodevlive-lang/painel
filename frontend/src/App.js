@@ -812,7 +812,7 @@ function SettingsPage() {
   );
 }
 
-function PublicContact() {
+function Website() {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [loading, setLoading] = useState(false);
 
@@ -829,55 +829,225 @@ function PublicContact() {
     setLoading(false);
   };
 
+  const services = [
+    {
+      title: 'Desenvolvimento Web',
+      description: 'Criamos sites e aplicações web modernas, responsivas e de alta performance.',
+      icon: '🌐'
+    },
+    {
+      title: 'Design UI/UX',
+      description: 'Interfaces intuitivas e experiências memoráveis para seus usuários.',
+      icon: '🎨'
+    },
+    {
+      title: 'Marketing Digital',
+      description: 'Estratégias completas para aumentar sua presença online e gerar resultados.',
+      icon: '📱'
+    },
+    {
+      title: 'Consultoria',
+      description: 'Orientação especializada para transformar suas ideias em realidade digital.',
+      icon: '💡'
+    }
+  ];
+
   return (
-    <div className="min-h-screen flex items-center justify-center p-4 bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50" data-testid="public-contact-page">
-      <Card className="w-full max-w-2xl">
-        <CardHeader className="text-center">
-          <CardTitle className="text-4xl mb-2">Entre em Contato</CardTitle>
-          <CardDescription className="text-lg">Estamos aqui para ajudar. Envie sua mensagem!</CardDescription>
-        </CardHeader>
-        <CardContent>
-          <form onSubmit={handleSubmit} className="space-y-6">
+    <div className="min-h-screen" data-testid="public-website">
+      {/* Header */}
+      <header className="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-gray-100">
+        <nav className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+          <h1 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+            Agência Digital
+          </h1>
+          <div className="flex gap-8 items-center">
+            <a href="#servicos" className="text-gray-600 hover:text-blue-600 transition-colors">Serviços</a>
+            <a href="#sobre" className="text-gray-600 hover:text-blue-600 transition-colors">Sobre</a>
+            <a href="#contato" className="text-gray-600 hover:text-blue-600 transition-colors">Contato</a>
+            <a href="/login" className="px-6 py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition-colors">
+              Login Admin
+            </a>
+          </div>
+        </nav>
+      </header>
+
+      {/* Hero Section */}
+      <section className="pt-32 pb-20 px-6 bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
+        <div className="max-w-7xl mx-auto text-center">
+          <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 bg-clip-text text-transparent leading-tight">
+            Transformamos Ideias em<br />Experiências Digitais
+          </h1>
+          <p className="text-xl md:text-2xl text-gray-600 mb-12 max-w-3xl mx-auto">
+            Somos uma agência digital especializada em criar soluções inovadoras que impulsionam seu negócio.
+          </p>
+          <div className="flex gap-4 justify-center flex-wrap">
+            <a href="#contato" className="px-8 py-4 bg-blue-600 text-white rounded-full text-lg font-medium hover:bg-blue-700 transition-all hover:scale-105" data-testid="cta-button">
+              Começar Projeto
+            </a>
+            <a href="#servicos" className="px-8 py-4 bg-white text-blue-600 rounded-full text-lg font-medium border-2 border-blue-600 hover:bg-blue-50 transition-all">
+              Ver Serviços
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section id="servicos" className="py-20 px-6 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">Nossos Serviços</h2>
+            <p className="text-xl text-gray-600">Soluções completas para o crescimento do seu negócio</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {services.map((service, idx) => (
+              <div key={idx} className="p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-50 hover:shadow-xl transition-all hover:scale-105" data-testid={`service-card-${idx}`}>
+                <div className="text-5xl mb-4">{service.icon}</div>
+                <h3 className="text-xl font-bold mb-3">{service.title}</h3>
+                <p className="text-gray-600">{service.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section id="sobre" className="py-20 px-6 bg-gradient-to-br from-slate-50 to-blue-50">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <Label htmlFor="name">Nome</Label>
-              <Input
-                id="name"
-                value={formData.name}
-                onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                required
-                data-testid="contact-name-input"
-                className="h-12"
-              />
+              <h2 className="text-4xl md:text-5xl font-bold mb-6">Sobre Nós</h2>
+              <p className="text-lg text-gray-600 mb-6">
+                Somos uma equipe apaixonada por tecnologia e design, dedicada a criar experiências digitais que fazem a diferença.
+              </p>
+              <p className="text-lg text-gray-600 mb-6">
+                Com anos de experiência no mercado, já ajudamos dezenas de empresas a alcançarem seus objetivos através de soluções inovadoras e personalizadas.
+              </p>
+              <div className="grid grid-cols-3 gap-8 mt-8">
+                <div>
+                  <div className="text-4xl font-bold text-blue-600 mb-2">50+</div>
+                  <div className="text-gray-600">Projetos</div>
+                </div>
+                <div>
+                  <div className="text-4xl font-bold text-blue-600 mb-2">30+</div>
+                  <div className="text-gray-600">Clientes</div>
+                </div>
+                <div>
+                  <div className="text-4xl font-bold text-blue-600 mb-2">5+</div>
+                  <div className="text-gray-600">Anos</div>
+                </div>
+              </div>
+            </div>
+            <div className="relative">
+              <div className="aspect-square rounded-3xl bg-gradient-to-br from-blue-400 to-indigo-600 opacity-20"></div>
+              <div className="absolute inset-0 flex items-center justify-center">
+                <div className="text-center">
+                  <div className="text-8xl mb-4">🚀</div>
+                  <p className="text-2xl font-bold text-gray-700">Inovação & Qualidade</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contato" className="py-20 px-6 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">Entre em Contato</h2>
+            <p className="text-xl text-gray-600">Vamos conversar sobre seu próximo projeto</p>
+          </div>
+          <div className="max-w-2xl mx-auto">
+            <Card>
+              <CardContent className="pt-6">
+                <form onSubmit={handleSubmit} className="space-y-6">
+                  <div>
+                    <Label htmlFor="name">Nome Completo</Label>
+                    <Input
+                      id="name"
+                      value={formData.name}
+                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                      required
+                      data-testid="contact-name-input"
+                      className="h-12"
+                      placeholder="Seu nome"
+                    />
+                  </div>
+                  <div>
+                    <Label htmlFor="email">Email</Label>
+                    <Input
+                      id="email"
+                      type="email"
+                      value={formData.email}
+                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                      required
+                      data-testid="contact-email-input"
+                      className="h-12"
+                      placeholder="seu@email.com"
+                    />
+                  </div>
+                  <div>
+                    <Label htmlFor="message">Mensagem</Label>
+                    <Textarea
+                      id="message"
+                      value={formData.message}
+                      onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                      required
+                      rows={6}
+                      data-testid="contact-message-input"
+                      placeholder="Como podemos ajudar?"
+                    />
+                  </div>
+                  <Button type="submit" className="w-full h-12 text-lg" disabled={loading} data-testid="contact-submit-button">
+                    {loading ? 'Enviando...' : 'Enviar Mensagem'}
+                  </Button>
+                </form>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-slate-900 text-white py-12 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid md:grid-cols-4 gap-8 mb-8">
+            <div>
+              <h3 className="text-2xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
+                Agência Digital
+              </h3>
+              <p className="text-gray-400">Transformando ideias em realidade digital.</p>
             </div>
             <div>
-              <Label htmlFor="email">Email</Label>
-              <Input
-                id="email"
-                type="email"
-                value={formData.email}
-                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                required
-                data-testid="contact-email-input"
-                className="h-12"
-              />
+              <h4 className="font-bold mb-4">Serviços</h4>
+              <ul className="space-y-2 text-gray-400">
+                <li><a href="#servicos" className="hover:text-white transition-colors">Desenvolvimento Web</a></li>
+                <li><a href="#servicos" className="hover:text-white transition-colors">Design UI/UX</a></li>
+                <li><a href="#servicos" className="hover:text-white transition-colors">Marketing Digital</a></li>
+              </ul>
             </div>
             <div>
-              <Label htmlFor="message">Mensagem</Label>
-              <Textarea
-                id="message"
-                value={formData.message}
-                onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                required
-                rows={6}
-                data-testid="contact-message-input"
-              />
+              <h4 className="font-bold mb-4">Empresa</h4>
+              <ul className="space-y-2 text-gray-400">
+                <li><a href="#sobre" className="hover:text-white transition-colors">Sobre Nós</a></li>
+                <li><a href="#contato" className="hover:text-white transition-colors">Contato</a></li>
+                <li><a href="/login" className="hover:text-white transition-colors">Área Admin</a></li>
+              </ul>
             </div>
-            <Button type="submit" className="w-full h-12 text-lg" disabled={loading} data-testid="contact-submit-button">
-              {loading ? 'Enviando...' : 'Enviar Mensagem'}
-            </Button>
-          </form>
-        </CardContent>
-      </Card>
+            <div>
+              <h4 className="font-bold mb-4">Contato</h4>
+              <ul className="space-y-2 text-gray-400">
+                <li>contato@agencia.com</li>
+                <li>+55 (11) 9999-9999</li>
+                <li>São Paulo, Brasil</li>
+              </ul>
+            </div>
+          </div>
+          <div className="border-t border-gray-800 pt-8 text-center text-gray-400">
+            <p>&copy; 2025 Agência Digital. Todos os direitos reservados.</p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
