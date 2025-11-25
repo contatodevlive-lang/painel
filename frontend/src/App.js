@@ -1016,30 +1016,33 @@ function Website() {
       </section>
 
       {/* Contact Section */}
-      <section id="contato" className="py-20 px-6 bg-white">
+      <section id="contato" className="py-24 px-6 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
+            <div className="inline-block px-4 py-2 bg-green-100 text-green-600 rounded-full text-sm font-semibold mb-4">
+              FALE CONOSCO
+            </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">Entre em Contato</h2>
             <p className="text-xl text-gray-600">Vamos conversar sobre seu próximo projeto</p>
           </div>
           <div className="max-w-2xl mx-auto">
-            <Card>
-              <CardContent className="pt-6">
+            <Card className="border-2 shadow-xl">
+              <CardContent className="pt-8 p-8">
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
-                    <Label htmlFor="name">Nome Completo</Label>
+                    <Label htmlFor="name" className="text-base font-semibold">Nome Completo</Label>
                     <Input
                       id="name"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       required
                       data-testid="contact-name-input"
-                      className="h-12"
+                      className="h-12 mt-2 border-2 focus:border-blue-500"
                       placeholder="Seu nome"
                     />
                   </div>
                   <div>
-                    <Label htmlFor="email">Email</Label>
+                    <Label htmlFor="email" className="text-base font-semibold">Email</Label>
                     <Input
                       id="email"
                       type="email"
@@ -1047,12 +1050,12 @@ function Website() {
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       required
                       data-testid="contact-email-input"
-                      className="h-12"
+                      className="h-12 mt-2 border-2 focus:border-blue-500"
                       placeholder="seu@email.com"
                     />
                   </div>
                   <div>
-                    <Label htmlFor="message">Mensagem</Label>
+                    <Label htmlFor="message" className="text-base font-semibold">Mensagem</Label>
                     <Textarea
                       id="message"
                       value={formData.message}
@@ -1060,11 +1063,17 @@ function Website() {
                       required
                       rows={6}
                       data-testid="contact-message-input"
+                      className="mt-2 border-2 focus:border-blue-500"
                       placeholder="Como podemos ajudar?"
                     />
                   </div>
-                  <Button type="submit" className="w-full h-12 text-lg" disabled={loading} data-testid="contact-submit-button">
-                    {loading ? 'Enviando...' : 'Enviar Mensagem'}
+                  <Button type="submit" className="w-full h-14 text-lg font-semibold bg-gradient-to-r from-blue-600 to-indigo-600 hover:shadow-xl hover:scale-[1.02] transition-all" disabled={loading} data-testid="contact-submit-button">
+                    {loading ? 'Enviando...' : (
+                      <span className="flex items-center justify-center gap-2">
+                        Enviar Mensagem
+                        <Send className="h-5 w-5" />
+                      </span>
+                    )}
                   </Button>
                 </form>
               </CardContent>
