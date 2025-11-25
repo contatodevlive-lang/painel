@@ -1146,13 +1146,12 @@ function App() {
     <div className="App">
       <BrowserRouter>
         <Routes>
-          <Route path="/contact" element={<PublicContact />} />
+          <Route path="/" element={<Website />} />
           <Route path="/login" element={user ? <Navigate to="/admin" /> : <Login onLogin={handleLogin} />} />
           <Route
             path="/admin/*"
             element={user ? <AdminLayout user={user} onLogout={handleLogout} /> : <Navigate to="/login" />}
           />
-          <Route path="/" element={<Navigate to={user ? "/admin" : "/login"} />} />
         </Routes>
       </BrowserRouter>
       <Toaster position="top-right" />
