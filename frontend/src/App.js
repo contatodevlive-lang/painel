@@ -833,22 +833,26 @@ function Website() {
     {
       title: 'Desenvolvimento Web',
       description: 'Criamos sites e aplicações web modernas, responsivas e de alta performance.',
-      icon: '🌐'
+      icon: Globe,
+      gradient: 'from-blue-500 to-cyan-500'
     },
     {
       title: 'Design UI/UX',
       description: 'Interfaces intuitivas e experiências memoráveis para seus usuários.',
-      icon: '🎨'
+      icon: Palette,
+      gradient: 'from-purple-500 to-pink-500'
     },
     {
       title: 'Marketing Digital',
       description: 'Estratégias completas para aumentar sua presença online e gerar resultados.',
-      icon: '📱'
+      icon: Smartphone,
+      gradient: 'from-orange-500 to-red-500'
     },
     {
       title: 'Consultoria',
       description: 'Orientação especializada para transformar suas ideias em realidade digital.',
-      icon: '💡'
+      icon: Lightbulb,
+      gradient: 'from-green-500 to-emerald-500'
     }
   ];
 
