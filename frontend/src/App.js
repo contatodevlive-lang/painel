@@ -939,38 +939,75 @@ function Website() {
       </section>
 
       {/* About Section */}
-      <section id="sobre" className="py-20 px-6 bg-gradient-to-br from-slate-50 to-blue-50">
+      <section id="sobre" className="py-24 px-6 bg-gradient-to-br from-gray-50 to-slate-100">
         <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div className="grid md:grid-cols-2 gap-16 items-center">
             <div>
+              <div className="inline-block px-4 py-2 bg-indigo-100 text-indigo-600 rounded-full text-sm font-semibold mb-4">
+                NOSSA HISTÓRIA
+              </div>
               <h2 className="text-4xl md:text-5xl font-bold mb-6">Sobre Nós</h2>
-              <p className="text-lg text-gray-600 mb-6">
-                Somos uma equipe apaixonada por tecnologia e design, dedicada a criar experiências digitais que fazem a diferença.
+              <p className="text-lg text-gray-600 mb-6 leading-relaxed">
+                Somos uma equipe apaixonada por tecnologia e design, dedicada a criar experiências digitais que fazem a diferença no mercado.
               </p>
-              <p className="text-lg text-gray-600 mb-6">
-                Com anos de experiência no mercado, já ajudamos dezenas de empresas a alcançarem seus objetivos através de soluções inovadoras e personalizadas.
+              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+                Com anos de experiência, já ajudamos dezenas de empresas a alcançarem seus objetivos através de soluções inovadoras e personalizadas.
               </p>
-              <div className="grid grid-cols-3 gap-8 mt-8">
-                <div>
-                  <div className="text-4xl font-bold text-blue-600 mb-2">50+</div>
-                  <div className="text-gray-600">Projetos</div>
+              <div className="grid grid-cols-3 gap-6">
+                <div className="text-center p-6 bg-white rounded-2xl shadow-sm">
+                  <div className="flex justify-center mb-3">
+                    <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
+                      <Folder className="h-6 w-6 text-white" />
+                    </div>
+                  </div>
+                  <div className="text-3xl font-bold text-gray-900 mb-1">50+</div>
+                  <div className="text-gray-600 text-sm font-medium">Projetos</div>
                 </div>
-                <div>
-                  <div className="text-4xl font-bold text-blue-600 mb-2">30+</div>
-                  <div className="text-gray-600">Clientes</div>
+                <div className="text-center p-6 bg-white rounded-2xl shadow-sm">
+                  <div className="flex justify-center mb-3">
+                    <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+                      <Users className="h-6 w-6 text-white" />
+                    </div>
+                  </div>
+                  <div className="text-3xl font-bold text-gray-900 mb-1">30+</div>
+                  <div className="text-gray-600 text-sm font-medium">Clientes</div>
                 </div>
-                <div>
-                  <div className="text-4xl font-bold text-blue-600 mb-2">5+</div>
-                  <div className="text-gray-600">Anos</div>
+                <div className="text-center p-6 bg-white rounded-2xl shadow-sm">
+                  <div className="flex justify-center mb-3">
+                    <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500 to-red-500 flex items-center justify-center">
+                      <Award className="h-6 w-6 text-white" />
+                    </div>
+                  </div>
+                  <div className="text-3xl font-bold text-gray-900 mb-1">5+</div>
+                  <div className="text-gray-600 text-sm font-medium">Anos</div>
                 </div>
               </div>
             </div>
             <div className="relative">
-              <div className="aspect-square rounded-3xl bg-gradient-to-br from-blue-400 to-indigo-600 opacity-20"></div>
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-center">
-                  <div className="text-8xl mb-4">🚀</div>
-                  <p className="text-2xl font-bold text-gray-700">Inovação & Qualidade</p>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="space-y-4">
+                  <div className="p-6 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl text-white">
+                    <TrendingUp className="h-8 w-8 mb-3" />
+                    <h3 className="font-bold text-lg mb-2">Crescimento</h3>
+                    <p className="text-sm opacity-90">Resultados mensuráveis</p>
+                  </div>
+                  <div className="p-6 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl text-white">
+                    <CheckCircle className="h-8 w-8 mb-3" />
+                    <h3 className="font-bold text-lg mb-2">Qualidade</h3>
+                    <p className="text-sm opacity-90">Padrões elevados</p>
+                  </div>
+                </div>
+                <div className="space-y-4 mt-8">
+                  <div className="p-6 bg-gradient-to-br from-orange-500 to-red-500 rounded-2xl text-white">
+                    <Zap className="h-8 w-8 mb-3" />
+                    <h3 className="font-bold text-lg mb-2">Agilidade</h3>
+                    <p className="text-sm opacity-90">Entregas rápidas</p>
+                  </div>
+                  <div className="p-6 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl text-white">
+                    <Award className="h-8 w-8 mb-3" />
+                    <h3 className="font-bold text-lg mb-2">Excelência</h3>
+                    <p className="text-sm opacity-90">Sempre inovando</p>
+                  </div>
                 </div>
               </div>
             </div>
