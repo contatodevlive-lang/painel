@@ -944,14 +944,14 @@ function Website() {
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div>
               <div className="inline-block px-4 py-2 bg-indigo-100 text-indigo-600 rounded-full text-sm font-semibold mb-4">
-                NOSSA HISTÓRIA
+                NOSSA EXPERTISE
               </div>
-              <h2 className="text-4xl md:text-5xl font-bold mb-6">Sobre Nós</h2>
+              <h2 className="text-4xl md:text-5xl font-bold mb-6">Especialistas em Sistemas Web</h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Somos uma equipe apaixonada por tecnologia e design, dedicada a criar experiências digitais que fazem a diferença no mercado.
+                Somos uma equipe especializada em desenvolvimento de sistemas web complexos, focada em criar soluções tecnológicas que resolvem problemas reais de negócio.
               </p>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                Com anos de experiência, já ajudamos dezenas de empresas a alcançarem seus objetivos através de soluções inovadoras e personalizadas.
+                Utilizamos as tecnologias mais modernas do mercado (React, FastAPI, Node.js, MongoDB, PostgreSQL) para entregar sistemas escaláveis, seguros e de alta performance.
               </p>
               <div className="grid grid-cols-3 gap-6">
                 <div className="text-center p-6 bg-white rounded-2xl shadow-sm">
