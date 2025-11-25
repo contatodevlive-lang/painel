@@ -1100,10 +1100,10 @@ function Website() {
             <div>
               <h4 className="font-bold mb-4 text-lg">Serviços</h4>
               <ul className="space-y-3 text-gray-300">
-                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Desenvolvimento Web</a></li>
-                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Design UI/UX</a></li>
-                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Marketing Digital</a></li>
-                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Consultoria</a></li>
+                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Sistemas Web</a></li>
+                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />APIs & Integrações</a></li>
+                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Painéis Admin</a></li>
+                <li><a href="#servicos" className="hover:text-blue-400 transition-colors flex items-center gap-2"><ArrowRight className="h-4 w-4" />Cloud & Database</a></li>
               </ul>
             </div>
             <div>
